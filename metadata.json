@@ -1,0 +1,6 @@
+{
+  "name": "Musafir Cafe",
+  "description": "A nostalgic indie mountain cafe experience with music, chai, and travel memories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
